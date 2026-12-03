@@ -21,7 +21,7 @@
         <!--  Auto 列以无穷宽测量子元素，Wrap 不会因列宽触发；MaxWidth 在测量阶段钳制宽度，两侧各保留 20px 短线与 10px 边距  -->
         <TextBlock
             Grid.Column="1"
-            MaxWidth="{c:Binding 'ActualWidth - 60'}"
+            MaxWidth="{c:Binding 'ActualWidth less 60 ? 0.0 : ActualWidth - 60'}"
             Margin="10,0"
             HorizontalAlignment="Center"
             VerticalAlignment="Center"

@@ -2333,6 +2333,7 @@ MAA는 비설치형 응용 프로그램으로, 삭제 시 레지스트리 항목
     <system:String x:Key="TaskQueue.Task.SwitchTheme">테마 변경</system:String>
     <system:String x:Key="TaskQueue.Task.UserDataUpdate">사용자 데이터 업데이트</system:String>
     <system:String x:Key="TaskQueue.Task.WakeUp">로그인</system:String>
+    <system:String x:Key="TaskQueue.Task.WeeklyPlan">자원 주간 계획</system:String>
     <system:String x:Key="TaskQueue.TaskAppend.Skip">{0}: {1} 작업 스킵</system:String>
     <system:String x:Key="TaskQueue.TaskCopied">작업 복사: {0}</system:String>
     <system:String x:Key="TaskQueue.TaskCopyFailed">작업 복사 실패</system:String>
@@ -2356,6 +2357,9 @@ MAA는 비설치형 응용 프로그램으로, 삭제 시 레지스트리 항목
     <system:String x:Key="TaskQueue.UserDataUpdate.Weekly">매주</system:String>
     <system:String x:Key="TaskQueue.WaitAndStop">대기 &amp; 중지</system:String>
     <system:String x:Key="TaskQueue.Waiting">전투가 끝나기를 기다리며……</system:String>
+    <system:String x:Key="TaskQueue.WeeklyPlan.Count">횟수</system:String>
+    <system:String x:Key="TaskQueue.WeeklyPlan.Edit">주간 계획 편집</system:String>
+    <system:String x:Key="TaskQueue.WeeklyPlan.StageUnavailable">{0} 스테이지는 오늘 이용할 수 없어 건너뛰었습니다</system:String>
     <system:String x:Key="Toast.SystemNotification">중요 알림 팝업</system:String>
     <system:String x:Key="Toast.SystemNotification.Info" xml:space="preserve">MAA는 설치하지 않는 포터블 프로그램입니다. 알림 기능은 Microsoft.Toolkit.Uwp.Notifications 라이브러리를 사용하며, 이 라이브러리는 기본적으로 실행 파일 경로를 등록 식별자로 사용합니다.
 여러 위치에서 MAA를 실행하면 Windows는 각 경로마다 별도의 알림 아이콘(예: 작업 표시줄 알림)을 생성합니다. 이는 라이브러리의 기본 동작이며 MAA가 제어하거나 자동으로 정리할 수 없습니다.

@@ -46,6 +46,8 @@ public class TaskSettingVisibilityInfo : PropertyChangedBase
 
     public bool Fight { get => field; set => SetAndNotify(ref field, value); }
 
+    public bool WeeklyPlan { get => field; set => SetAndNotify(ref field, value); }
+
     public bool Mall { get => field; set => SetAndNotify(ref field, value); }
 
     public bool Award { get => field; set => SetAndNotify(ref field, value); }
@@ -153,6 +155,7 @@ public class TaskSettingVisibilityInfo : PropertyChangedBase
             RecruitTask => Recruit = enable,
             InfrastTask => Infrast = enable,
             FightTask => Fight = enable,
+            WeeklyPlanTask => WeeklyPlan = enable,
             MallTask => Mall = enable,
             AwardTask => Award = enable,
             OperProgressTask => OperProgress = enable,
@@ -170,7 +173,7 @@ public class TaskSettingVisibilityInfo : PropertyChangedBase
     private void UpdateAdvancedSettingsVisibility(BaseTask task)
     {
         AdvancedSettingsVisibility = task switch {
-            AwardTask or StartUpTask or UserDataUpdateTask or OperProgressTask or SwitchThemeTask => false,
+            AwardTask or StartUpTask or UserDataUpdateTask or OperProgressTask or SwitchThemeTask or WeeklyPlanTask => false,
             _ => true,
         };
     }
@@ -181,6 +184,7 @@ public class TaskSettingVisibilityInfo : PropertyChangedBase
         Recruit = false;
         Infrast = false;
         Fight = false;
+        WeeklyPlan = false;
         Mall = false;
         Award = false;
         OperProgress = false;

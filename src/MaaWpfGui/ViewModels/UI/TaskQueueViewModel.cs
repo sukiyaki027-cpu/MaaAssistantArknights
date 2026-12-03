@@ -138,6 +138,8 @@ public class TaskQueueViewModel : Screen
     /// </summary>
     public static DepotMaintainTaskUserControlModel DepotMaintainTask => DepotMaintainTaskUserControlModel.Instance;
 
+    public static WeeklyPlanTaskUserControlModel WeeklyPlanTask => WeeklyPlanTaskUserControlModel.Instance;
+
     /// <summary>
     /// Gets 更换主题任务Model
     /// </summary>
@@ -1784,6 +1786,7 @@ public class TaskQueueViewModel : Screen
         [
             new TaskTypeItem(LocalizationHelper.GetString("TaskQueue.Task.StartUp"), typeof(StartUpTask)),
             new TaskTypeItem(LocalizationHelper.GetString("TaskQueue.Task.Fight"), typeof(FightTask)),
+            new TaskTypeItem(LocalizationHelper.GetString("TaskQueue.Task.WeeklyPlan"), typeof(WeeklyPlanTask)),
             new TaskTypeItem(LocalizationHelper.GetString("TaskQueue.Task.Infrast"), typeof(InfrastTask)),
             new TaskTypeItem(LocalizationHelper.GetString("TaskQueue.Task.Recruit"), typeof(RecruitTask)),
             new TaskTypeItem(LocalizationHelper.GetString("TaskQueue.Task.Mall"), typeof(MallTask)),
@@ -1803,6 +1806,7 @@ public class TaskQueueViewModel : Screen
             item.Display = item.Value.Name switch {
                 nameof(StartUpTask) => LocalizationHelper.GetString("TaskQueue.Task.StartUp"),
                 nameof(FightTask) => LocalizationHelper.GetString("TaskQueue.Task.Fight"),
+                nameof(WeeklyPlanTask) => LocalizationHelper.GetString("TaskQueue.Task.WeeklyPlan"),
                 nameof(InfrastTask) => LocalizationHelper.GetString("TaskQueue.Task.Infrast"),
                 nameof(RecruitTask) => LocalizationHelper.GetString("TaskQueue.Task.Recruit"),
                 nameof(MallTask) => LocalizationHelper.GetString("TaskQueue.Task.Mall"),

@@ -2334,6 +2334,7 @@ MAA は非インストール型のアプリケーションであり、レジス�
     <system:String x:Key="TaskQueue.Task.SwitchTheme">テーマ変更</system:String>
     <system:String x:Key="TaskQueue.Task.UserDataUpdate">ユーザーデータ更新</system:String>
     <system:String x:Key="TaskQueue.Task.WakeUp">ウェイクアップ</system:String>
+    <system:String x:Key="TaskQueue.Task.WeeklyPlan">資源調達の週間計画</system:String>
     <system:String x:Key="TaskQueue.TaskAppend.Skip">{0}: {1} タスクをスキップしました</system:String>
     <system:String x:Key="TaskQueue.TaskCopied">タスクをコピーしました: {0}</system:String>
     <system:String x:Key="TaskQueue.TaskCopyFailed">タスクのコピーに失敗しました</system:String>
@@ -2357,6 +2358,9 @@ MAA は非インストール型のアプリケーションであり、レジス�
     <system:String x:Key="TaskQueue.UserDataUpdate.Weekly">毎週</system:String>
     <system:String x:Key="TaskQueue.WaitAndStop">待機 &amp; 停止</system:String>
     <system:String x:Key="TaskQueue.Waiting">ミッション終了を待っています……</system:String>
+    <system:String x:Key="TaskQueue.WeeklyPlan.Count">回数</system:String>
+    <system:String x:Key="TaskQueue.WeeklyPlan.Edit">週間計画を編集</system:String>
+    <system:String x:Key="TaskQueue.WeeklyPlan.StageUnavailable">{0} は本日利用できないためスキップしました</system:String>
     <system:String x:Key="Toast.SystemNotification">重要な通知をポップアップする</system:String>
     <system:String x:Key="Toast.SystemNotification.Info" xml:space="preserve">MAA は非インストール型のポータブルソフトウェアで、通知機能は Microsoft.Toolkit.Uwp.Notifications ライブラリを使用しています。このライブラリはデフォルトで実行ファイルのパスを登録識別子として使用します。
 複数の場所から MAA を起動すると、Windows は各パスごとに別々の通知アイコン（タスクバーのトーストなど）を作成します。これはライブラリのデフォルト動作であり、MAA は制御または自動削除できません。

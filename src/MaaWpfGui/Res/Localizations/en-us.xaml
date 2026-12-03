@@ -2332,6 +2332,7 @@ Right-clicking other options will check/uncheck this option simultaneously</syst
     <system:String x:Key="TaskQueue.Task.SwitchTheme">Switch Theme</system:String>
     <system:String x:Key="TaskQueue.Task.UserDataUpdate">Update Doctor Data</system:String>
     <system:String x:Key="TaskQueue.Task.WakeUp">Login</system:String>
+    <system:String x:Key="TaskQueue.Task.WeeklyPlan">Weekly Resource Plan</system:String>
     <system:String x:Key="TaskQueue.TaskAppend.Skip">{0}: {1} task skip</system:String>
     <system:String x:Key="TaskQueue.TaskCopied">Task copied: {0}</system:String>
     <system:String x:Key="TaskQueue.TaskCopyFailed">Task copy failed</system:String>
@@ -2355,6 +2356,9 @@ Right-clicking other options will check/uncheck this option simultaneously</syst
     <system:String x:Key="TaskQueue.UserDataUpdate.Weekly">Weekly</system:String>
     <system:String x:Key="TaskQueue.WaitAndStop">Wait &amp; Stop</system:String>
     <system:String x:Key="TaskQueue.Waiting">Waiting for the mission completion…</system:String>
+    <system:String x:Key="TaskQueue.WeeklyPlan.Count">Runs</system:String>
+    <system:String x:Key="TaskQueue.WeeklyPlan.Edit">Edit Weekly Plan</system:String>
+    <system:String x:Key="TaskQueue.WeeklyPlan.StageUnavailable">Skipped {0}: stage unavailable today</system:String>
     <system:String x:Key="Toast.SystemNotification">System Notification</system:String>
     <system:String x:Key="Toast.SystemNotification.Info" xml:space="preserve">MAA is a portable (non-installed) application. Its notification feature uses the Microsoft.Toolkit.Uwp.Notifications library, which by default registers notifications using the application's executable path.
 If you have run MAA from multiple locations, Windows will create separate notification icons (e.g., in the taskbar toast) for each path. This is the default behavior of the library and cannot be controlled or cleaned up automatically by MAA.

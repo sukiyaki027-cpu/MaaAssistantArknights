@@ -2333,6 +2333,7 @@ DEBUG 目录下保存的图片有数量限制，超出后会自动清理旧图�
     <system:String x:Key="TaskQueue.Task.SwitchTheme">更换主题</system:String>
     <system:String x:Key="TaskQueue.Task.UserDataUpdate">更新数据</system:String>
     <system:String x:Key="TaskQueue.Task.WakeUp">开始唤醒</system:String>
+    <system:String x:Key="TaskQueue.Task.WeeklyPlan">资源周计划</system:String>
     <system:String x:Key="TaskQueue.TaskAppend.Skip">{0}: {1} 任务跳过</system:String>
     <system:String x:Key="TaskQueue.TaskCopied">已复制任务: {0}</system:String>
     <system:String x:Key="TaskQueue.TaskCopyFailed">任务复制失败</system:String>
@@ -2356,6 +2357,9 @@ DEBUG 目录下保存的图片有数量限制，超出后会自动清理旧图�
     <system:String x:Key="TaskQueue.UserDataUpdate.Weekly">每周</system:String>
     <system:String x:Key="TaskQueue.WaitAndStop">等待 &amp; 停止</system:String>
     <system:String x:Key="TaskQueue.Waiting">正在等待当前任务结束……</system:String>
+    <system:String x:Key="TaskQueue.WeeklyPlan.Count">次数</system:String>
+    <system:String x:Key="TaskQueue.WeeklyPlan.Edit">编辑周计划</system:String>
+    <system:String x:Key="TaskQueue.WeeklyPlan.StageUnavailable">关卡 {0} 今日不可用，已跳过</system:String>
     <system:String x:Key="Toast.SystemNotification">重要信息弹出系统通知</system:String>
     <system:String x:Key="Toast.SystemNotification.Info" xml:space="preserve">MAA 是非安装型软件，通知功能使用 Microsoft.Toolkit.Uwp.Notifications 库，该库默认以程序所在路径作为注册标识。
 如果从多个路径启动过 MAA，Windows 会为每个路径生成不同的通知来源图标（如任务栏弹窗图标），这是该库的默认行为，MAA 无法控制或自动清除。

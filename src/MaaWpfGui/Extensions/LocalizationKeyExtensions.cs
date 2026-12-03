@@ -55,6 +55,7 @@ public static class LocalizationKeyExtensions
     {
         TaskType.StartUp => "TaskQueue.Task.StartUp",
         TaskType.Fight => "TaskQueue.Task.Fight",
+        TaskType.WeeklyPlan => "TaskQueue.Task.WeeklyPlan",
         TaskType.OperProgress => "TaskQueue.Task.OperProgress",
         TaskType.Recruit => "TaskQueue.Task.Recruit",
         TaskType.Infrast => "TaskQueue.Task.Infrast",
